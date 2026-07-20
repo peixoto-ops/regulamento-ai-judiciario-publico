@@ -1,0 +1,7 @@
+theme: jekyll-theme-cayman
+title: Regulamento AI Judiciário
+description: Ferramentas forenses e protocolos jurídicos para detecção e impugnação de decisões automatizadas por IA no Judiciário brasileiro.
+github:
+  is_project_page: true
+  repository_url: https://github.com/peixoto-ops/regulamento-ai-judiciario-publico
+show_downloads: true
